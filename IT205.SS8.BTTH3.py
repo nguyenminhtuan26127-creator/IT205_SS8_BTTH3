@@ -28,9 +28,7 @@ while True:
         print("Lua chon khong hop le!")
         continue
 
-    # ==========================
     # CHUC NANG 1
-    # ==========================
     if choice == 1:
 
         while True:
@@ -125,9 +123,7 @@ while True:
             delivery_note.upper()
         )
 
-    # ==========================
     # CHUC NANG 2
-    # ==========================
     elif choice == 2:
 
         order_code = input(
@@ -149,9 +145,7 @@ while True:
         print("Ma don hang ban dau:", original_code)
         print("Ma don hang sau chuan hoa:", order_code)
 
-    # ==========================
     # CHUC NANG 3
-    # ==========================
     elif choice == 3:
 
         print("\n===== AN SO DIEN THOAI =====")
@@ -206,9 +200,7 @@ while True:
                 hidden_receiver_phone
             )
 
-    # ==========================
     # CHUC NANG 4
-    # ==========================
     elif choice == 4:
 
         if delivery_note.strip() == "":
@@ -253,9 +245,7 @@ while True:
 
                 print(new_note)
 
-    # ==========================
     # CHUC NANG 5
-    # ==========================
     elif choice == 5:
         print("Thoat chuong trinh")
         break
